@@ -5,3 +5,16 @@ Welcome to the VagrantByMe-Wiki!
 * mySQL: 5.7.25
 * VagrantBox: 6.0.4
 * Vagrant: 2.2.4
+
+### Installation:
+* Install [VirtualBox 6](https://www.virtualbox.org/)
+* Install [Vagrant 2.2.4](https://www.vagrantup.com/)
+* Install Vagrant-Plugin [VBguest](https://github.com/dotless-de/vagrant-vbguest)
+`vagrant plugin install vagrant-vbguest`
+* Install Vagrant-Plugin [Hostmanager](https://github.com/devopsgroup-io/vagrant-hostmanager)
+`vagrant plugin install vagrant-hostmanager`
+
+### Usage:
+* Put the "Vagrantfile" and "bootstrap" in your project
+* Modify `config.vm.hostname` [Vagrantfile - #73]
+* Run `vagrant up`
