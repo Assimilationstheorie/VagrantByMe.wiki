@@ -19,3 +19,7 @@ Welcome to the VagrantByMe-Wiki!
 * Modify `config.vm.hostname` [Vagrantfile - #73]
 * Run `vagrant up` and wait
 * Open your modified hostname in Browser [Default: [http://vagrantbyme.local/](http://vagrantbyme.local/)]
+
+### Database:
+* Open MODIFIEDHOSTNAME.local/phpmyadmin in Browser [Default: [http://vagrantbyme.local/phpmyadmin/](http://vagrantbyme.local/phpmyadmin/)]
+* Username and passwort is `root` [Change it in the bootstrap-file - #4]!
