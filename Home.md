@@ -18,3 +18,4 @@ Welcome to the VagrantByMe-Wiki!
 * Put the "Vagrantfile" and "bootstrap" in your project
 * Modify `config.vm.hostname` [Vagrantfile - #73]
 * Run `vagrant up`
+* Open your modified hostname in Browser [Default: [http://vagrantbyme.local/](http://vagrantbyme.local/)]
