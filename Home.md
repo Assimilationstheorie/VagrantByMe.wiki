@@ -7,7 +7,7 @@ Welcome to the VagrantByMe-Wiki!
 * Vagrant: 2.2.4
 
 ### Installation:
-* Install [VirtualBox 6](https://www.virtualbox.org/) -[Older Builds](https://www.virtualbox.org/wiki/Download_Old_Builds_6_0)
+* Install [VirtualBox 6](https://www.virtualbox.org/) - [Older Builds](https://www.virtualbox.org/wiki/Download_Old_Builds_6_0)
 * Install [Vagrant 2.2.4](https://www.vagrantup.com/) - [Older Builds](https://releases.hashicorp.com/vagrant)
 * Install Vagrant-Plugin [VBguest](https://github.com/dotless-de/vagrant-vbguest)
 `vagrant plugin install vagrant-vbguest`
