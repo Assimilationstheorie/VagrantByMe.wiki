@@ -3,12 +3,12 @@ Welcome to the VagrantByMe-Wiki!
 ### Facts:
 * PHP: 7.2.16
 * mySQL: 5.7.25
-* VirtualBox: 6.0.4
-* Vagrant: 2.2.4
+* VirtualBox: 6.0.x
+* Vagrant: 2.2.6
 
 ### Installation:
-* Install [VirtualBox 6](https://www.virtualbox.org/) - [Older Builds](https://www.virtualbox.org/wiki/Download_Old_Builds_6_0)
-* Install [Vagrant 2.2.4](https://www.vagrantup.com/) - [Older Builds](https://releases.hashicorp.com/vagrant)
+* Install [VirtualBox 6.0.x](https://www.virtualbox.org/) - [Older Builds](https://www.virtualbox.org/wiki/Download_Old_Builds_6_0)
+* Install [Vagrant 2.2.6](https://www.vagrantup.com/) - [Older Builds](https://releases.hashicorp.com/vagrant)
 * Install Vagrant-Plugin [VBguest](https://github.com/dotless-de/vagrant-vbguest)
 `vagrant plugin install vagrant-vbguest`
 * Install Vagrant-Plugin [Hostmanager](https://github.com/devopsgroup-io/vagrant-hostmanager)
